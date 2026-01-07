@@ -176,6 +176,57 @@
             </a>
         </div>
     </div>
+    
+    <div class="news-block" style="font-size: 0.7rem;">
+        <h2 class="news-title">New Release: AI Remove Background GIMP3 Plugin</h2>
+        <div class="news-content">
+            <p>We're excited to announce the release of our new <strong>AI Remove Background GIMP3 Plugin</strong>, bringing AI-powered background removal directly into the GIMP image editor!</p>
+            
+            <p><strong>Key Features:</strong></p>
+            <ul>
+                <li><strong>AI-Powered Background Removal</strong> - Seamlessly removes backgrounds using the rembg AI library</li>
+                <li><strong>Native GIMP Integration</strong> - Works directly within GIMP's filter menu</li>
+                <li><strong>Multiple Model Support</strong> - Choose from different AI models for optimal results</li>
+                <li><strong>Single Image Processing</strong> - Process individual images with AI precision</li>
+                <li><strong>Simple Workflow</strong> - Access via Filters > Development > ISM Tools menu</li>
+            </ul>
+            
+            <p><strong>Installation:</strong></p>
+            <pre style="background: rgba(255,255,255,0.1); padding: 15px; border-radius: 5px; overflow-x: auto; margin: 15px 0;">
+# Clone the plugin repository
+git clone https://github.com/ismdevteam/gimp3-rembg-plugin.git
+
+# Install rembg in GIMP's Python environment
+flatpak run --command=bash org.gimp.GIMP --verbose
+python3 -m ensurepip --upgrade
+python3 -m pip install rembg[cli]
+
+# Copy plugin to GIMP (Linux)
+cp -r gimp3-rembg-plugin ~/.config/GIMP/3.0/plug-ins/
+
+# Restart GIMP
+flatpak run org.gimp.GIMP --verbose</pre>
+
+            <p><strong>Usage:</strong></p>
+            <ol style="margin: 15px 0; padding-left: 20px;">
+                <li>Open your image in GIMP 2.99+</li>
+                <li>Navigate to <strong>Filters > Development > ISM Tools > AI Remove Background...</strong></li>
+                <li>Select your preferred AI model</li>
+                <li>Click <strong>OK</strong> to process</li>
+            </ol>
+
+            <p><strong>Requirements:</strong></p>
+            <ul>
+                <li>GIMP 2.99 or later</li>
+                <li>Python 3.x environment</li>
+                <li>rembg package installed</li>
+            </ul>
+
+            <p>Perfect for graphic designers, photo editors, and anyone needing quick background removal without leaving GIMP!</p>
+            <p><strong>License:</strong> GPLv3 - Free and open-source</p>
+            <a href="https://github.com/ismdevteam/gimp3-rembg-plugin" class="news-link" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </div>
+    </div>
 
     <div class="news-block" style="font-size: 0.7rem;">
         <h2 class="news-title">New Libtorrent Feature: Fileless Torrent Operation with Piece Cache</h2>
