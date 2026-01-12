@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+    xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  
+  <!-- Main domain -->
+  <url>
+    <loc>https://appism.ru</loc>
+    <lastmod>2026-01-12T00:00:00+00:00</lastmod>
+    <priority>1.0</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  
+  <!-- Alternative store domain -->
+  <url>
+    <loc>https://appism.store</loc>
+    <lastmod>2026-01-12T00:00:00+00:00</lastmod>
+    <priority>0.9</priority>
+    <changefreq>daily</changefreq>
+  </url>
+  
+  <!-- Tool pages referenced in index.html -->
+  <url>
+    <loc>https://appism.ru/tools/app-icon-generator.php</loc>
+    <lastmod>2026-01-12T00:00:00+00:00</lastmod>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  
+  <url>
+    <loc>https://appism.ru/tools/cyan-colors-palette.html</loc>
+    <lastmod>2026-01-12T00:00:00+00:00</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  
+  <url>
+    <loc>https://appism.ru/tools/cga-colors-palette.html</loc>
+    <lastmod>2026-01-12T00:00:00+00:00</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  
+  <!-- External GitHub repositories (optional - some SEOs include external links) -->
+  <url>
+    <loc>https://github.com/ismdevteam/gimp3-rembg-plugin</loc>
+    <lastmod>2026-01-12T00:00:00+00:00</lastmod>
+    <priority>0.6</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  
+  <url>
+    <loc>https://github.com/ismdevteam/libtorrent/tree/piece-cache-feature</loc>
+    <lastmod>2026-01-12T00:00:00+00:00</lastmod>
+    <priority>0.6</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  
+  <url>
+    <loc>https://github.com/ismdevteam/chmodx</loc>
+    <lastmod>2026-01-12T00:00:00+00:00</lastmod>
+    <priority>0.6</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  
+  <url>
+    <loc>https://github.com/ismdevteam/nautilus-all-folder-size-calculation</loc>
+    <lastmod>2026-01-12T00:00:00+00:00</lastmod>
+    <priority>0.6</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  
+  <url>
+    <loc>https://github.com/ismdevteam/directory-structure-creator</loc>
+    <lastmod>2026-01-12T00:00:00+00:00</lastmod>
+    <priority>0.6</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  
+  <!-- External resources -->
+  <url>
+    <loc>https://ismdevteam.github.io/deb</loc>
+    <lastmod>2026-01-12T00:00:00+00:00</lastmod>
+    <priority>0.5</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  
+</urlset>
