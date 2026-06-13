@@ -178,6 +178,61 @@
     </div>
     
     <div class="news-block" style="font-size: 0.7rem;">
+    <h2 class="news-title">📁 DeepSeek Archive Viewer – просмотр и поиск по экспортированным чатам</h2>
+    <div class="news-content">
+        <p>Представляем <strong>DeepSeek Archive Viewer</strong> – мощный HTML/JS инструмент для просмотра, поиска и навигации по экспортированным файлам <code>conversations.json</code> из DeepSeek Chat.</p>
+        
+        <p><strong>Ключевые возможности:</strong></p>
+        <ul>
+            <li>📂 Работает с файлами до <strong>100+ МБ</strong> (виртуальная прокрутка)</li>
+            <li>🔍 <strong>Два уровня поиска</strong>: глобальный по всем диалогам + поиск внутри текущего чата (регистрозависимый, мин. 3 символа, задержка 1 с)</li>
+            <li>🧭 <strong>Навигация по сообщениям</strong>: кнопки Top / Prev / Next / Bottom + клавиши ↑ ↓ Home End</li>
+            <li>📝 <strong>Нумерация сообщений</strong> – клик по «#42 You» мгновенно переходит к сообщению</li>
+            <li>📋 <strong>Копирование</strong>: текущего сообщения или всего диалога (Ctrl+C / Ctrl+A)</li>
+            <li>🔖 <strong>Закладки в URL</strong>: <code>?conversation=941&message=204</code> – точное восстановление позиции</li>
+            <li>💾 <strong>Автозагрузка последнего файла</strong> через IndexedDB (после первого выбора файл подхватывается автоматически)</li>
+            <li>🎨 <strong>Тёмная тема</strong> в стиле DeepSeek</li>
+            <li>🖥️ <strong>Не требует установки</strong> – один HTML файл, работает офлайн</li>
+        </ul>
+        
+        <p><strong>Как получить conversations.json:</strong></p>
+        <ol style="margin: 10px 0 10px 20px;">
+            <li>Зайдите на <a href="https://chat.deepseek.com" target="_blank" style="color:#4fc3f7;">chat.deepseek.com</a> и авторизуйтесь</li>
+            <li>Нажмите на аватар → <strong>Settings</strong> (Настройки)</li>
+            <li>В разделе <strong>Data</strong> (или <strong>Privacy</strong>) выберите <strong>Export data</strong> / <strong>Download conversations</strong></li>
+            <li>Скачайте файл <code>conversations.json</code></li>
+        </ol>
+        
+        <p><strong>Использование:</strong></p>
+        <pre style="background: rgba(255,255,255,0.1); padding: 15px; border-radius: 5px; overflow-x: auto; margin: 15px 0;">
+# Скачайте последнюю версию
+git clone https://github.com/ismdevteam/deepseek-archive-viewer.git
+cd deepseek-archive-viewer
+
+# Откройте deepseek-archive-viewer.html в браузере
+firefox deepseek-archive-viewer.html   # или просто дважды кликните
+
+# Загрузите ваш conversations.json через кнопку "📂 Load conversations.json"
+        </pre>
+        
+        <p><strong>Настройка смещения прокрутки (если заголовок перекрывает сообщения):</strong><br>
+        Откройте HTML в текстовом редакторе и измените значение <code>SCROLL_OFFSET_PX</code> (по умолчанию 128).</p>
+        
+        <p><strong>Горячие клавиши:</strong></p>
+        <ul>
+            <li><kbd>↑</kbd>/<kbd>↓</kbd> – предыдущее/следующее сообщение</li>
+            <li><kbd>Home</kbd>/<kbd>End</kbd> – первое/последнее сообщение</li>
+            <li><kbd>Ctrl+C</kbd> – копировать текущее сообщение</li>
+            <li><kbd>Ctrl+A</kbd> – копировать весь диалог</li>
+        </ul>
+        
+        <p>Идеально подходит для архивирования, анализа и поиска по вашим беседам с DeepSeek.</p>
+        <p><strong>Лицензия:</strong> GPLv3 – свободное и открытое ПО.</p>
+        <a href="https://github.com/ismdevteam/deepseek-archive-viewer" class="news-link" target="_blank" rel="noopener noreferrer">🌐 GitHub – скачать и звёзды</a>
+    </div>
+    </div>    
+    
+    <div class="news-block" style="font-size: 0.7rem;">
         <h2 class="news-title">New Release: AI Remove Background GIMP3 Plugin</h2>
         <div class="news-content">
             <p>We're excited to announce the release of our new <strong>AI Remove Background GIMP3 Plugin</strong>, bringing AI-powered background removal directly into the GIMP image editor!</p>
