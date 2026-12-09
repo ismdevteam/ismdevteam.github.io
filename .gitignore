@@ -1,3 +1,4 @@
 cgi-bin/
+.local/
 .ssh/
 .bash_history
