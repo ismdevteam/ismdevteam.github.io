@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>CGA Color Palettes</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            text-align: center;
+            padding: 20px;
+        }
+        h1 {
+            margin-bottom: 20px;
+        }
+        h2 {
+            margin: 30px 0 15px;
+            color: #333;
+        }
+        .palette-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            max-width: 1000px;
+            margin: 0 auto 40px;
+        }
+        .color-box {
+            display: inline-flex;
+            width: 140px;
+            height: 140px;
+            margin: 8px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            flex-direction: column;
+            box-sizing: border-box;
+            padding: 8px;
+            text-align: center;
+            word-break: break-word;
+            font-size: 14px;
+        }
+        .dark-text { color: #000; }
+        .light-text { color: #fff; }
+        .palette-info {
+            max-width: 800px;
+            margin: 0 auto 30px;
+            padding: 15px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        /* Table styles */
+        .table-container {
+            max-width: 100%;
+            overflow-x: auto;
+            margin: 20px auto;
+            -webkit-overflow-scrolling: touch;
+        }
+        table {
+            margin: 0 auto;
+            border-collapse: collapse;
+            background-color: white;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            min-width: 600px;
+        }
+        th, td {
+            padding: 8px 12px;
+            border: 1px solid #ddd;
+            text-align: center;
+            font-size: 14px;
+        }
+        th {
+            background-color: #f2f2f2;
+            position: sticky;
+            top: 0;
+        }
+        caption {
+            font-weight: bold;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+        
+        /* Mobile-specific styles */
+        @media (max-width: 768px) {
+            .color-box {
+                width: 100px;
+                height: 100px;
+                font-size: 12px;
+            }
+            th, td {
+                padding: 6px 8px;
+                font-size: 12px;
+            }
+            caption {
+                font-size: 14px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .color-box {
+                width: 80px;
+                height: 80px;
+                font-size: 10px;
+            }
+            th, td {
+                padding: 4px 6px;
+                font-size: 11px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>CGA Color Palettes</h1>
+    
+    <div class="palette-info">
+        <p>The Color Graphics Adapter (CGA) offered several different palette modes with distinct color selections.</p>
+    </div>
+
+    <h2>Standard 16-Color Palette</h2>
+    <div class="palette-container">
+        <div class="color-box dark-text" style="background-color: #000000;">Black<br>#000000</div>
+        <div class="color-box light-text" style="background-color: #0000AA;">Blue<br>#0000AA</div>
+        <div class="color-box dark-text" style="background-color: #00AA00;">Green<br>#00AA00</div>
+        <div class="color-box dark-text" style="background-color: #00AAAA;">Cyan<br>#00AAAA</div>
+        <div class="color-box light-text" style="background-color: #AA0000;">Red<br>#AA0000</div>
+        <div class="color-box light-text" style="background-color: #AA00AA;">Magenta<br>#AA00AA</div>
+        <div class="color-box light-text" style="background-color: #AA5500;">Brown<br>#AA5500</div>
+        <div class="color-box dark-text" style="background-color: #AAAAAA;">Light Gray<br>#AAAAAA</div>
+        
+        <div class="color-box dark-text" style="background-color: #555555;">Dark Gray<br>#555555</div>
+        <div class="color-box light-text" style="background-color: #5555FF;">Light Blue<br>#5555FF</div>
+        <div class="color-box dark-text" style="background-color: #55FF55;">Light Green<br>#55FF55</div>
+        <div class="color-box dark-text" style="background-color: #55FFFF;">Light Cyan<br>#55FFFF</div>
+        <div class="color-box light-text" style="background-color: #FF5555;">Light Red<br>#FF5555</div>
+        <div class="color-box light-text" style="background-color: #FF55FF;">Light Magenta<br>#FF55FF</div>
+        <div class="color-box dark-text" style="background-color: #FFFF55;">Yellow<br>#FFFF55</div>
+        <div class="color-box dark-text" style="background-color: #FFFFFF;">White<br>#FFFFFF</div>
+    </div>
+
+    <h2>CGA Hardware Palettes</h2>
+    <div class="table-container">
+        <table>
+            <caption>CGA hardware palettes on a RGBI monitor</caption>
+            <tbody>
+                <tr>
+                    <th rowspan="3">#</th>
+                    <th colspan="4">Mode 4</th>
+                    <th colspan="2">Mode 5</th>
+                </tr>
+                <tr>
+                    <th colspan="2">Palette 0</th>
+                    <th colspan="2">Palette 1</th>
+                    <th rowspan="2">low intensity</th>
+                    <th rowspan="2">high intensity</th>
+                </tr>
+                <tr>
+                    <th>low intensity</th>
+                    <th>high intensity</th>
+                    <th>low intensity</th>
+                    <th>high intensity</th>
+                </tr>
+                <tr>
+                    <td>0</td>
+                    <td style="color:white; background:#000;">0 – background</td>
+                    <td style="color:white; background:#000;">0 – background</td>
+                    <td style="color:white; background:#000;">0 – background</td>
+                    <td style="color:white; background:#000;">0 – background</td>
+                    <td style="color:white; background:#000;">0 – background</td>
+                    <td style="color:white; background:#000;">0 – background</td>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td style="color:white; background:#0a0;">2 – green</td>
+                    <td style="color:black; background:#5f5;">10 – light green</td>
+                    <td style="color:white; background:#0aa;">3 – cyan</td>
+                    <td style="color:black; background:#5ff;">11 – light cyan</td>
+                    <td style="color:white; background:#0aa;">3 – cyan</td>
+                    <td style="color:black; background:#5ff;">11 – light cyan</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td style="color:white; background:#a00;">4 – red</td>
+                    <td style="color:black; background:#f55;">12 – light red</td>
+                    <td style="color:white; background:#a0a;">5 – magenta</td>
+                    <td style="color:black; background:#f5f;">13 – light magenta</td>
+                    <td style="color:white; background:#a00;">4 – red</td>
+                    <td style="color:black; background:#f55;">12 – light red</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td style="color:white; background:#a50;">6 – brown</td>
+                    <td style="color:black; background:#ff5;">14 – yellow</td>
+                    <td style="color:black; background:#aaa;">7 – light gray</td>
+                    <td style="color:black; background:#fff;">15 – white</td>
+                    <td style="color:black; background:#aaa;">7 – light gray</td>
+                    <td style="color:black; background:#fff;">15 – white</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
