@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /deb/
+
+Sitemap: https://appism.ru/sitemap.xml
