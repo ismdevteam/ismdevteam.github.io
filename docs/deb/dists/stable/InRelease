@@ -2,14 +2,14 @@ Origin: ismdevteam.github.io
 Label: ismdevteam.github.io
 Suite: stable
 Codename: stable
-Version: 1.1
+Version: 1.2
 Architectures: all
 Components: main
 Description: Custom repository for nautilus-all-folder-size-calculation
-Date: Wed, 09 Dec 2026 06:24:05 +0000
+Date: Wed, 09 Dec 2026 07:38:53 +0000
 MD5Sum:
- 509c0c5ac730ac19921b60218399b352 1840 main/binary-all/Packages
- a7b8717f99c5aa09d7eb07cd99cc9278 661 main/binary-all/Packages.gz
+ 5b9f0c12eaf007b606d1bd0cfc80493f 2780 main/binary-all/Packages
+ f7cb7a249297fb44ec8fd971c949a70c 768 main/binary-all/Packages.gz
 SHA256:
- 530ab455b95682e63b86e113487ca9a05b50c5cec75cd7b0b871a19b48371dac 1840 main/binary-all/Packages
- 7d1416c3940f4f335361bf8373964878baae2ecf5c6eabc382b355f7017f745c 661 main/binary-all/Packages.gz
+ f0453ca10a8c343508abf49bae8368e7227cbc33a9bc90fbdc576e1fe1b61809 2780 main/binary-all/Packages
+ 685d964b6d9cd2476fc54c0371042570ef8c73b77c064db2bec4dab3ef50d4c6 768 main/binary-all/Packages.gz
