@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appism — Redirecting…</title>
+    <script>
+        (function () {
+            var match = window.location.pathname.match(/^\/([a-z0-9-]+)\/?$/);
+            var target = match ? '/#' + match[1] + window.location.search : '/';
+            window.location.replace(target);
+        })();
+    </script>
+</head>
+<body style="background:#0d3d6b;color:#fff;font-family:Arial,sans-serif;text-align:center;padding:2rem;">
+    <p>Redirecting to <a style="color:#4fc3f7;" href="/">appism.ru</a>…</p>
+</body>
+</html>
