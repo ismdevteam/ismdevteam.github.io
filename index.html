@@ -303,7 +303,7 @@
 
     <div class="news-block" id="ism-coming-soon" style="font-size: 0.7rem;">
         <div class="news-header">
-            <h2 class="news-title"><a href="#ism-coming-soon">🎬 New Release: ism-coming-soon — Cinematic "Coming Soon" Landing Page</a></h2>
+            <h2 class="news-title"><a href="#ism-coming-soon">🎬 14.12.2026 Release: ism-coming-soon — Cinematic "Coming Soon" Landing Page</a></h2>
             <button type="button" class="copy-link-btn" data-slug="ism-coming-soon" title="Copy direct link" aria-label="Copy direct link to this news"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg><span class="copy-tooltip">Copied!</span></button>
         </div>
         <div class="news-content">
@@ -329,7 +329,7 @@
 
     <div class="news-block" id="gimp3-rembg-plugin" style="font-size: 0.7rem;">
         <div class="news-header">
-            <h2 class="news-title"><a href="#gimp3-rembg-plugin">New Release: AI Remove Background GIMP3 Plugin</a></h2>
+            <h2 class="news-title"><a href="#gimp3-rembg-plugin">29.09.2026 Release: AI Remove Background GIMP3 Plugin</a></h2>
             <button type="button" class="copy-link-btn" data-slug="gimp3-rembg-plugin" title="Copy direct link" aria-label="Copy direct link to this news"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg><span class="copy-tooltip">Copied!</span></button>
         </div>
         <div class="news-content">
@@ -378,6 +378,71 @@ flatpak run org.gimp.GIMP --verbose</pre>
             <p>Perfect for graphic designers, photo editors, and anyone needing quick background removal without leaving GIMP!</p>
             <p><strong>License:</strong> GPLv3 - Free and open-source</p>
             <a href="https://github.com/ismdevteam/gimp3-rembg-plugin" class="news-link" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </div>
+    </div>
+
+    <div class="news-block" id="kimi-sessions-viewer" style="font-size: 0.7rem;">
+        <div class="news-header">
+            <h2 class="news-title"><a href="#kimi-sessions-viewer">🌙 Kimi Sessions Viewer – browse local Kimi Code CLI chats</a></h2>
+            <button type="button" class="copy-link-btn" data-slug="kimi-sessions-viewer" title="Copy direct link" aria-label="Copy direct link to this news"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg><span class="copy-tooltip">Copied!</span></button>
+        </div>
+        <div class="news-content">
+            <p>Introducing <strong>Kimi Sessions Viewer</strong> – a simple, read-only browser for your local <strong>Kimi Code CLI</strong> sessions. Open one HTML file, pick your <code>~/.kimi-code</code> folder, and instantly browse everything you talked about with Kimi. Nothing is uploaded anywhere.</p>
+
+            <p style="background: rgba(124, 108, 255, 0.2); padding: 10px; border-radius: 8px; border-left: 4px solid #7c6cff;">
+                🌐 <strong>Online version:</strong> <a href="https://ismdevteam.github.io/kimi-sessions-viewer/" target="_blank" style="color:#7c6cff;">ismdevteam.github.io/kimi-sessions-viewer</a><br>
+                📥 <strong>Repository:</strong> <a href="https://github.com/ismdevteam/kimi-sessions-viewer" target="_blank" style="color:#7c6cff;">github.com/ismdevteam/kimi-sessions-viewer</a>
+            </p>
+
+            <p><strong>Key features:</strong></p>
+            <ul>
+                <li>📂 <strong>Load the whole <code>~/.kimi-code</code> folder</strong> automatically — reads <code>session_index.jsonl</code>, <code>state.json</code>, and <code>agents/*/wire.jsonl</code></li>
+                <li>📄 <strong>Or load individual files</strong> — <code>wire.jsonl</code>, <code>state.json</code>, <code>session_index.jsonl</code></li>
+                <li>🔍 <strong>Global search</strong> across all session titles and messages</li>
+                <li>🔎 <strong>In-chat search</strong> inside the current session (case-sensitive, min. 3 chars)</li>
+                <li>🧭 <strong>Message navigation</strong>: Top / Prev / Next / Bottom buttons + ↑ ↓ keys</li>
+                <li>🔗 <strong>Bookmarkable URLs</strong>: <code>?session=&lt;id&gt;&message=N</code> — restore exact session and message</li>
+                <li>💾 <strong>Auto-restore last folder</strong> via IndexedDB</li>
+                <li>⚡ <strong>Zero-click auto-load</strong> when the viewer is placed inside <code>~/.kimi-code</code> (Firefox)</li>
+                <li>🧠 <strong>Show thinking &amp; tool blocks</strong>, plus optional system messages</li>
+                <li>🌙 <strong>Dark theme</strong> in Kimi style</li>
+                <li>🖥️ <strong>No installation required</strong> — single HTML file, works offline</li>
+            </ul>
+
+            <p><strong>How to install Kimi Code CLI:</strong></p>
+            <ol style="margin: 10px 0 10px 20px;">
+                <li>Open a terminal and run the official installer:<br>
+                    <code style="background: rgba(255,255,255,0.1); padding: 2px 6px; border-radius: 4px;">curl -fsSL https://code.kimi.ai/kimi-code/install.sh | bash</code></li>
+                <li>Restart your terminal (or run <code>source ~/.bashrc</code> / <code>source ~/.zshrc</code>)</li>
+                <li>Check it works: <code>kimi --version</code></li>
+            </ol>
+
+            <p><strong>Usage:</strong></p>
+            <pre style="background: rgba(255,255,255,0.1); padding: 15px; border-radius: 5px; overflow-x: auto; margin: 15px 0;">
+# Online version (recommended):
+# Just open in browser: https://ismdevteam.github.io/kimi-sessions-viewer/
+
+# Local version:
+git clone https://github.com/ismdevteam/kimi-sessions-viewer.git
+cd kimi-sessions-viewer
+# Open kimi-sessions-viewer.html in browser
+firefox kimi-sessions-viewer.html   # or just double-click
+
+# Click "📂 Load ~/.kimi-code folder" and select your ~/.kimi-code directory
+            </pre>
+
+            <p><strong>Hotkeys:</strong></p>
+            <ul>
+                <li><kbd>↑</kbd>/<kbd>↓</kbd> – previous/next message</li>
+            </ul>
+
+            <p>Perfect for reviewing, searching, and sharing exact moments from your Kimi CLI conversations.</p>
+            <p><strong>License:</strong> GPLv3 – free and open source software.</p>
+
+            <div style="display: flex; gap: 10px; margin-top: 15px; flex-wrap: wrap;">
+                <a href="https://ismdevteam.github.io/kimi-sessions-viewer/" class="news-link" target="_blank" rel="noopener noreferrer" style="background-color: #7c6cff;">🚀 Open online version</a>
+                <a href="https://github.com/ismdevteam/kimi-sessions-viewer" class="news-link" target="_blank" rel="noopener noreferrer">🌐 GitHub – download and star</a>
+            </div>
         </div>
     </div>
 
@@ -452,7 +517,7 @@ firefox deepseek-arhive-viewer.html   # or just double-click
 
     <div class="news-block" id="nautilus-folder-size" style="font-size: 0.7rem;">
         <div class="news-header">
-            <h2 class="news-title"><a href="#nautilus-folder-size">New Release: Nautilus All Folder Size Calculation Extension v1.2</a></h2>
+            <h2 class="news-title"><a href="#nautilus-folder-size">09.12.2026 Release: Nautilus All Folder Size Calculation Extension v1.2</a></h2>
             <button type="button" class="copy-link-btn" data-slug="nautilus-folder-size" title="Copy direct link" aria-label="Copy direct link to this news"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg><span class="copy-tooltip">Copied!</span></button>
         </div>
         <div class="news-content">
@@ -511,7 +576,7 @@ sudo reboot
 
     <div class="news-block" id="libtorrent-piece-cache" style="font-size: 0.7rem;">
         <div class="news-header">
-            <h2 class="news-title"><a href="#libtorrent-piece-cache">New Libtorrent Feature: Fileless Torrent Operation with Piece Cache</a></h2>
+            <h2 class="news-title"><a href="#libtorrent-piece-cache">14.02.2026 Libtorrent Feature: Fileless Torrent Operation with Piece Cache</a></h2>
             <button type="button" class="copy-link-btn" data-slug="libtorrent-piece-cache" title="Copy direct link" aria-label="Copy direct link to this news"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg><span class="copy-tooltip">Copied!</span></button>
         </div>
         <div class="news-content">
@@ -572,7 +637,7 @@ cache_root/
 
     <div class="news-block" id="chmodx" style="font-size: 0.7rem;">
         <div class="news-header">
-            <h2 class="news-title"><a href="#chmodx">New Developer Tool: chmodx - Intuitive File Permission Management</a></h2>
+            <h2 class="news-title"><a href="#chmodx">25.08.2025 Developer Tool: chmodx - Intuitive File Permission Management</a></h2>
             <button type="button" class="copy-link-btn" data-slug="chmodx" title="Copy direct link" aria-label="Copy direct link to this news"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg><span class="copy-tooltip">Copied!</span></button>
         </div>
         <div class="news-content">
@@ -609,7 +674,7 @@ cache_root/
 
     <div class="news-block" id="directory-structure-creator" style="font-size: 0.7rem;">
         <div class="news-header">
-            <h2 class="news-title"><a href="#directory-structure-creator">New Developer Tool: Directory Structure Creator</a></h2>
+            <h2 class="news-title"><a href="#directory-structure-creator">24.06.2025 Developer Tool: Directory Structure Creator</a></h2>
             <button type="button" class="copy-link-btn" data-slug="directory-structure-creator" title="Copy direct link" aria-label="Copy direct link to this news"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg><span class="copy-tooltip">Copied!</span></button>
         </div>
         <div class="news-content">
@@ -705,7 +770,7 @@ chmod +x create-dir-from-xml.sh
 
     <div class="news-block" id="cyan-colors-palette" style="font-size: 0.7rem;">
         <div class="news-header">
-            <h2 class="news-title"><a href="#cyan-colors-palette">New Design Tool: Cyan Colors Palette</a></h2>
+            <h2 class="news-title"><a href="#cyan-colors-palette">20.07.2025 Design Tool: Cyan Colors Palette</a></h2>
             <button type="button" class="copy-link-btn" data-slug="cyan-colors-palette" title="Copy direct link" aria-label="Copy direct link to this news"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg><span class="copy-tooltip">Copied!</span></button>
         </div>
         <div class="news-content">
