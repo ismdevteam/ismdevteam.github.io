@@ -301,6 +301,32 @@
 
     <div id="news-nav"><a href="./" id="showAllNews">&larr; Show all news</a></div>
 
+    <div class="news-block" id="ism-hls" style="font-size: 0.7rem;">
+        <div class="news-header">
+            <h2 class="news-title"><a href="#ism-hls">🎬 29.12.2026 Release: ism-hls — HLS(ISM) Frame-Accurate Multi-Screen Sync Protocol</a></h2>
+            <button type="button" class="copy-link-btn" data-slug="ism-hls" title="Copy direct link" aria-label="Copy direct link to this news"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg><span class="copy-tooltip">Copied!</span></button>
+        </div>
+        <div class="news-content">
+            <p>Introducing <strong>ism-hls</strong> — the canonical protocol description and demos for <strong>HLS(ISM)</strong> (HeadLighterSYNC): frame-accurate, synchronized video and animation across unlimited screens, scheduled against a shared UTC wall clock. Distributed genlock for browsers — the same frame on every device at the same moment, with offline-capable delivery including USB distribution.</p>
+
+            <p><strong>Key Features:</strong></p>
+            <ul>
+                <li><strong>Shared UTC Timebase</strong> - Monotonic wall-clock clock discipline refined against time.now: a network offset is trusted only after 3 agreeing samples, the validated net-vs-OS difference is remembered, and large corrections must be double-confirmed — no clock jumps, no silent drift</li>
+                <li><strong>Deterministic Wall-Clock Schedule</strong> - The show occupies fixed slots on an epoch-continuous grid; every frame and audio event is a pure function of (slotStart, elapsed) — instant self-correction after reloads</li>
+                <li><strong>Frames, Not Video</strong> - Content is a 24 fps JPEG frame sequence; the displayed frame index is floor(elapsed × 24). No decoder, instant seeking</li>
+                <li><strong>Timestretcher Audio Engine</strong> - Per-frame "pre|slice|post" audio chunks with symmetric anti-click fades, scheduled on the WebAudio clock so sound stays sample-locked to the frame grid</li>
+                <li><strong>HLSISM Container</strong> - Project-owned .hlsism ZIP package: frame sequence + audio slices + self-contained player + project metadata — a screen only needs the package and a wall clock to join a show</li>
+                <li><strong>Offline Delivery</strong> - Single-file players and extracted .hlsism packages run from file:// or a USB stick with no connectivity at all</li>
+            </ul>
+
+            <p>The production toolset lives in <a href="https://github.com/ismdevteam/ism-coming-soon" target="_blank" rel="noopener noreferrer">ism-coming-soon</a>: the ISM-HLS Web Editor (v0.9.24) renders your own shows to HTML single-file / .hlsism, with the ism-audio-timestretcher test bench as the audio reference implementation.</p>
+
+            <p><strong>License:</strong> ISM Author's Custom License (Source-Available / All Rights Reserved)</p>
+            <a href="https://standupcafe.moscow/watch/" class="news-link" target="_blank" rel="noopener noreferrer" style="background-color: #10a37f;">🚀 Live Demo</a>
+            <a href="https://github.com/ismdevteam/ism-hls" class="news-link" target="_blank" rel="noopener noreferrer">🌐 View on GitHub</a>
+        </div>
+    </div>
+
     <div class="news-block" id="ism-coming-soon" style="font-size: 0.7rem;">
         <div class="news-header">
             <h2 class="news-title"><a href="#ism-coming-soon">🎬 14.12.2026 Release: ism-coming-soon — Cinematic "Coming Soon" Landing Page</a></h2>
